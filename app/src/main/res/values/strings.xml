@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Gyan Sankalp</string>
+    <string name="app_tagline">GYAN SANKALP – AI Education</string>
+    <string name="ai_firebase_notice">Sample AI Mode: Live Gemini AI Teacher requires Firebase setup. Responses below are clearly labeled offline educational samples.</string>
+</resources>

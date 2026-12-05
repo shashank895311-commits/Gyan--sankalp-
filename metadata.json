@@ -1,0 +1,6 @@
+{
+  "name": "Gyan Sankalp",
+  "description": "GYAN SANKALP – AI Education: Bilingual Class 6-12 General Studies & Competitive Exam Platform with AI Teacher, Mock Tests, Current Affairs, and Progress Tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
